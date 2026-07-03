@@ -1,7 +1,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi+there+%F0%9F%91%8B+I'm+Rohit+H+Sankeshwari)](https://git.io/typing-svg)
 
-# 👋 Hi, I'm Rohit
 🎓 Computer Science & Engineering Student
+
 📊 Aspiring Data Analyst | 🤖 AI & Machine Learning Enthusiast | 💻 Python Developer
 
 ---
